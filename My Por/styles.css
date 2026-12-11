@@ -1,0 +1,390 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: #e1388d;
+    color: #5b064a;
+}
+
+
+header {
+    background: #ee94eb;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    color: #e34e9b;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #68466e;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e34e9b;
+}
+
+/* HOME */
+.hero {
+
+    min-height: 85vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #e17cad, #f3eff9);
+}
+
+.profile-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #884d83;
+    margin-bottom: 12px;
+}
+
+.hero h3 {
+    color: #a35e99;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #c77bb5;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #965b9b;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: #9678bd;
+}
+
+/* SECTIONS */
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h1 {
+    color: #884d83;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    color: #947b98;
+    line-height: 1.7;
+}
+
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(140, 90, 140, 0.12);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h2 {
+    color: #a45d98;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.card p,
+.card li {
+    line-height: 1.7;
+    color: #6f5c73;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+
+.about-me-card {
+    text-align: center;
+}
+
+.about-photo {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #f3b5d9;
+    box-shadow: 0 5px 15px rgba(140, 90, 140, 0.2);
+    margin: 0 auto 20px;
+    transition: 0.3s;
+}
+
+.about-photo:hover {
+    transform: scale(1.05);
+}
+
+
+.education-card {
+    text-align: center;
+}
+
+.school-photo {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 4px solid #f3b5d9;
+    box-shadow: 0 5px 15px rgba(140, 90, 140, 0.2);
+    margin: 0 auto 20px;
+    transition: 0.3s;
+}
+
+.school-photo:hover {
+    transform: scale(1.05);
+}
+
+
+.activities-section {
+    background: #f9eafa;
+}
+
+.activities-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+.activity-card a,
+.view-btn {
+    display: block;
+    text-decoration: none;
+    background: #e954a0;
+    color: white;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.activity-card a:hover,
+.view-btn:hover {
+    background: #a65d9d;
+    transform: translateY(-3px);
+}
+
+
+.activity-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    border: 2px solid #f3c5df;
+    background: #ffe2f0;
+    transition: 0.3s;
+}
+
+.activity-card:hover .activity-image {
+    transform: scale(1.03);
+}
+
+
+.activity-card h2 {
+    color: #e34e9b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+
+.activity-card p {
+    color: #806c84;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+
+.activity-card span {
+    display: inline-block;
+    background: #ffe1ef;
+    color: #c34b91;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.btn,
+.section-btn {
+    display: inline-block;
+    background: #d77eae;
+    color: white;
+    text-decoration: none;
+    padding: 15px 38px;
+    border-radius: 30px;
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(150, 90, 130, 0.25);
+    transition: 0.3s ease;
+}
+
+.btn:hover,
+.section-btn:hover {
+    background: #b85c91;
+    transform: translateY(-3px);
+}
+
+
+.section-btn {
+    margin-top: 35px;
+}
+
+
+footer {
+    background: #dcb9df;
+    text-align: center;
+    padding: 25px;
+    color: #68466e;
+    line-height: 1.8;
+}
+
+
+.back-home-container {
+    text-align: center;
+    padding: 30px 20px;
+    background: #fff5fa;
+}
+
+.back-home-btn {
+    display: inline-block;
+    background: #d77eae;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(150, 90, 130, 0.2);
+    transition: 0.3s;
+}
+
+.back-home-btn:hover {
+    background: #b85c91;
+    transform: translateY(-4px);
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section h1 {
+        font-size: 28px;
+    }
+
+    .activity-image {
+        height: 180px;
+    }
+
+    .about-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .school-photo {
+        height: 150px;
+    }
+
+    .map-container {
+        height: 450px;
+    }
+}

@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML DOM Events</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>HTML DOM Events</h1>
+        <h2>The onmouseenter Event</h2>
+
+        <p class="intro">
+            This example demonstrates the difference between
+            <strong>onmousemove</strong>,
+            <strong>onmouseenter</strong>, and
+            <strong>onmouseover</strong>.
+        </p>
+
+        <!-- THREE MOUSE EVENT BOXES -->
+        <div class="box-row">
+
+            <!-- ONMOUSEMOVE -->
+            <div class="event-box box-move" onmousemove="myMoveFunction()">
+                <p class="event-title">onmousemove</p>
+                <p id="demo1">Mouse over me!</p>
+            </div>
+
+            <!-- ONMOUSEENTER -->
+            <div class="event-box box-enter" onmouseenter="myEnterFunction()">
+                <p class="event-title">onmouseenter</p>
+                <p id="demo2">Mouse over me!</p>
+            </div>
+
+            <!-- ONMOUSEOVER -->
+            <div class="event-box box-over" onmouseover="myOverFunction()">
+                <p class="event-title">onmouseover</p>
+                <p id="demo3">Mouse over me!</p>
+            </div>
+
+        </div>
+
+        <!-- EVENT DESCRIPTIONS -->
+        <div class="descriptions">
+
+            <p>
+                <strong>onmousemove:</strong>
+                Occurs every time the mouse pointer is moved over an element.
+            </p>
+
+            <p>
+                <strong>onmouseenter:</strong>
+                Only occurs when the mouse pointer enters an element.
+            </p>
+
+            <p>
+                <strong>onmouseover:</strong>
+                Occurs when the mouse pointer enters an element or its child elements.
+            </p>
+
+        </div>
+
+        <!-- BACK TO MY PORTFOLIO -->
+        <div class="portfolio-back">
+            <a href="../My%20Por/index.html#activities">
+                ← Back to My Portfolio
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+    font-family: 'Times New Roman', sans-serif;
+    background: #f4f4f9 url('images/pic.jpg') repeat;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Colored Main Centered Card */
+.container {
+    background-color: #fff5fa;
+    border: 2px solid #f472b6;
+    border-radius: 14px;
+    padding: 35px 30px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(214, 51, 132, 0.18);
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #be185d;
+    font-size: 26px;
+}
+
+.subtitle {
+    color: #6b21a8;
+    margin-top: 0;
+    margin-bottom: 22px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.alert-box {
+    background-color: #ffe3f1;
+    border: 2px solid #eb6dbd;
+    border-radius: 10px;
+    padding: 25px 20px;
+    margin-bottom: 18px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+button {
+    padding: 12px 28px;
+    background-color: #eb6dbd;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(235, 109, 189, 0.35);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background-color: #8b5cf6;
+    transform: translateY(-2px);
+}
+
+button:active {
+    background-color: #0284c7;
+    transform: translateY(0);
+}
+
+/* Bottom Colored Info Box */
+.note-box {
+    background-color: #e0f2fe;
+    border: 1.5px solid #38bdf8;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: #0c4a6e;
+    font-size: 14px;
+}
+
+/* BACK TO PORTFOLIO BUTTON */
+.portfolio-back {
+    margin-top: 20px;
+    background-color: #ffe3f1;
+    border: 1.5px solid #eb6dbd;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.portfolio-back a {
+    display: block;
+    background-color: #e954a0;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.portfolio-back a:hover {
+    background-color: #be185d;
+    transform: translateY(-3px);
+}

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode Match | Fashion Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!--MAIN HEADER AND NAVIGATION-->
+    <header class="site-header">
+        <a href="#" class="logo" data-page="home">Mode<span>Match.</span></a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <button class="nav-button active" data-page="home">Home</button>
+            <button class="nav-button" data-page="lookbook">Lookbook</button>
+            <button class="nav-button" data-page="builder">Outfit Builder</button>
+            <button class="nav-button cart-nav-button" data-page="cart">Cart <span id="cart-count">0</span></button>
+            <button class="nav-button" data-page="settings">Settings</button>
+            <button class="nav-button" data-page="about">About</button>
+        </nav>
+
+        <div class="user-area">
+            <span id="welcome-name">Hi, User</span>
+            <button id="logout-button" class="text-button">Change User</button>
+        </div>
+    </header>
+
+    <main class="app-main">
+
+
+        <!--HOME PAGE-->
+        <section id="page-home" class="app-page active-page">
+            <div class="hero-card">
+                <div>
+                    <p class="eyebrow">YOUR STYLE. YOUR MATCH.</p>
+                    <h1>Fashion that matches you.</h1>
+                    <p class="hero-text">Shop clothing, explore outfit ideas, and build a look that works for you.</p>
+                    <div class="button-row">
+                        <button class="primary-button" data-page="lookbook">Start Shopping</button>
+                        <button class="secondary-button" data-page="builder">Build an Outfit</button>
+                    </div>
+                </div>
+                <div class="hero-photo-card">
+                    <img src="images/shirt-beige.jpg" alt="Beige fashion shirt">
+                </div>
+            </div>
+
+            <div class="quick-section">
+                <div class="section-heading compact-heading">
+                    <p class="eyebrow">SHOP BY COLLECTION</p>
+                    <h2>Find your category</h2>
+                </div>
+                <div class="quick-grid">
+                    <button class="quick-card" data-collection="female" data-page="lookbook">
+                        <span>01</span><strong>Women</strong><small>Simple everyday fashion</small>
+                    </button>
+                    <button class="quick-card" data-collection="boys" data-page="lookbook">
+                        <span>02</span><strong>Men</strong><small>Clean and comfortable styles</small>
+                    </button>
+                    <button class="quick-card" data-collection="unisex" data-page="lookbook">
+                        <span>03</span><strong>Unisex</strong><small>Styles for everyone</small>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOOKBOOK PAGE
+            Two tabs: Outfit Ideas and Shop. -->
+        <section id="page-lookbook" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">FASHION DISCOVERY</p>
+                <h1>Lookbook</h1>
+                <p>Choose inspiration or shop individual clothing pieces.</p>
+            </div>
+
+            <div class="tab-bar" role="tablist">
+                <button class="tab-button active" data-lookbook-tab="ideas">Outfit Ideas</button>
+                <button class="tab-button" data-lookbook-tab="shop">Shop</button>
+            </div>
+
+
+            <!-- Outfit Ideas tab -->
+            <div id="lookbook-ideas" class="tab-panel active-tab-panel">
+                <div class="ideas-grid">
+                    <article class="idea-card">
+                        <img src="images/shirt-beige.jpg" alt="Beige casual outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Everyday</span>
+                            <h3>Neutral Everyday</h3>
+                            <p>Beige top with relaxed neutral bottoms.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="neutral">Use This
+                                Outfit</button>
+                        </div>
+                    </article>
+                    <article class="idea-card">
+                        <img src="images/shirt-black.jpg" alt="Black minimalist outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Minimalist</span>
+                            <h3>Black &amp; Clean</h3>
+                            <p>Simple dark pieces for an easy look.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="black">Use This
+                                Outfit</button>
+                        </div>
+                    </article>
+                    <article class="idea-card">
+                        <img src="images/shirt-pink.jpg" alt="Pink casual outfit inspiration">
+                        <div class="idea-content">
+                            <span class="tag">Casual</span>
+                            <h3>Soft Weekend</h3>
+                            <p>A relaxed look with a soft color accent.</p>
+                            <button class="primary-button use-outfit-button" data-outfit="weekend">Use This
+                                Outfit</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Shop tab -->
+            <div id="lookbook-shop" class="tab-panel">
+                <div class="shop-toolbar">
+                    <input id="search-input" type="search" placeholder="Search clothing...">
+                    <select id="gender-filter">
+                        <option value="all">All Collections</option>
+                        <option value="female">Women</option>
+                        <option value="boys">Men</option>
+                        <option value="unisex">Unisex</option>
+                    </select>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="tops">Tops</option>
+                        <option value="bottoms">Bottoms</option>
+                        <option value="outerwear">Outerwear</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                    <select id="style-filter">
+                        <option value="all">All Styles</option>
+                        <option value="casual">Casual</option>
+                        <option value="minimalist">Minimalist</option>
+                        <option value="streetwear">Streetwear</option>
+                        <option value="formal">Formal</option>
+                    </select>
+                    <button id="reset-filters" class="small-button">Reset</button>
+                </div>
+                <p id="product-result-count" class="result-count"></p>
+                <div id="lookbook-grid" class="product-grid"></div>
+            </div>
+        </section>
+
+        <!-- PRODUCT DETAILS PAGE -->
+        <section id="page-product" class="app-page">
+            <button class="back-button" data-page="lookbook">← Back to Shop</button>
+            <div id="product-details" class="product-details"></div>
+        </section>
+
+        <!-- OUTFIT BUILDER PAGE -->
+        <section id="page-builder" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">CREATE YOUR OWN LOOK</p>
+                <h1>Outfit Builder</h1>
+                <p>Select pieces and see your outfit update without leaving the page.</p>
+            </div>
+
+            <div class="builder-layout">
+                <aside class="selected-outfit-panel">
+                    <div class="sticky-panel">
+                        <h2>Your Selected Outfit</h2>
+                        <p class="panel-note">Your selected pieces stay here while you shop.</p>
+                        <div id="selected-outfit-list" class="selected-outfit-list"></div>
+                        <div class="builder-total">
+                            <span>Total</span>
+                            <strong id="outfit-total">₱0</strong>
+                        </div>
+                        <button id="builder-checkout" class="primary-button full-button" disabled>Checkout
+                            Outfit</button>
+                        <button id="clear-outfit" class="secondary-button full-button">Clear Outfit</button>
+                    </div>
+                </aside>
+
+                <div class="builder-products-panel">
+                    <div class="builder-toolbar">
+                        <label for="builder-category">Choose a category</label>
+                        <select id="builder-category">
+                            <option value="all">All Products</option>
+                            <option value="tops">Tops</option>
+                            <option value="bottoms">Bottoms</option>
+                            <option value="outerwear">Outerwear</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
+                    </div>
+                    <div id="styling-products" class="builder-product-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!--CART PAGE-->
+        <section id="page-cart" class="app-page">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR SHOPPING BAG</p>
+                <h1>Cart</h1>
+                <p>Review your items before moving to checkout.</p>
+            </div>
+
+            <div class="tab-bar cart-tabs">
+                <button class="tab-button active" data-cart-tab="cart">Cart</button>
+                <button class="tab-button" data-cart-tab="checkout">Checkout</button>
+            </div>
+
+            <div id="cart-panel" class="cart-panel active-tab-panel"></div>
+            <div id="checkout-panel" class="checkout-panel tab-panel"></div>
+        </section>
+
+        <!-- SETTINGS -->
+        <section id="page-settings" class="app-page narrow-page">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR PREFERENCES</p>
+                <h1>Settings</h1>
+                <p>Manage simple Mode Match preferences.</p>
+            </div>
+
+            <div class="settings-card">
+                <div class="setting-row">
+                    <div>
+                        <h3>Username</h3>
+                        <p id="settings-username">User</p>
+                    </div>
+                    <button id="change-username-button" class="small-button">Change</button>
+                </div>
+                <div class="setting-row">
+                    <div>
+                        <h3>Appearance</h3>
+                        <p>Choose how Mode Match looks.</p>
+                    </div>
+                    <div class="theme-switch">
+                        <button class="theme-button" data-theme="light">Light</button>
+                        <button class="theme-button" data-theme="dark">Dark</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section id="page-about" class="app-page narrow-page">
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT MODE MATCH</p>
+                <h1>About</h1>
+                <p>Simple fashion discovery, styling, and shopping in one place.</p>
+            </div>
+
+            <div class="about-card">
+                <h2>What is Mode Match?</h2>
+                <p>Mode Match is a web-based fashion styling and shopping application that helps users discover
+                    clothing, combine pieces, and shop coordinated outfits.</p>
+
+                <div class="about-grid">
+                    <div>
+                        <h3>Shop</h3>
+                        <p>Browse Women, Men, and Unisex clothing with product details, sizes, colors, and stock
+                            information.</p>
+                    </div>
+                    <div>
+                        <h3>Style</h3>
+                        <p>Use Outfit Ideas and the Outfit Builder to create coordinated looks for different occasions.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Simple Shopping</h3>
+                        <p>Save selected items in your cart, review your bag, and continue to a simple checkout summary.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-note">
+                    <strong>Project:</strong> Mode Match<br>
+                    <strong>Team:</strong> Aiza Mae L. Datu and Marnie O. Libago
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SIZE GUIDE MODAL -->
+    <div id="size-guide-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="size-guide-title">
+        <div class="modal-card">
+            <button class="modal-close" id="close-size-guide">×</button>
+            <h2 id="size-guide-title">Size Guide</h2>
+            <table class="size-table">
+                <thead>
+                    <tr>
+                        <th>Size</th>
+                        <th>Chest</th>
+                        <th>Waist</th>
+                        <th>Hip</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S</td>
+                        <td>34–36 in</td>
+                        <td>26–28 in</td>
+                        <td>35–37 in</td>
+                    </tr>
+                    <tr>
+                        <td>M</td>
+                        <td>38–40 in</td>
+                        <td>30–32 in</td>
+                        <td>39–41 in</td>
+                    </tr>
+                    <tr>
+                        <td>L</td>
+                        <td>42–44 in</td>
+                        <td>34–36 in</td>
+                        <td>43–45 in</td>
+                    </tr>
+                    <tr>
+                        <td>XL</td>
+                        <td>46–48 in</td>
+                        <td>38–40 in</td>
+                        <td>47–49 in</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a href="#home" class="logo footer-logo">Mode<span>Match.</span></a>
+
+        <p>Discover your style. Find your match.</p>
+
+        <p class="copyright">© 2026 Mode Match. All rights reserved.</p>
+
+        <!-- BACK TO MY PORTFOLIO -->
+        <div class="back-home-container">
+            <a href="../My%20Por/index.html#activities" class="back-home-btn">
+                 Back to My Portfolio
+            </a>
+        </div>
+
+    </footer>

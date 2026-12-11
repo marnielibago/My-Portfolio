@@ -1,0 +1,44 @@
+
+        body {
+            background: url('images/download.jpg') repeat;
+            text-align: center;
+        }
+
+        table {
+            border: 1px solid black;
+            width: 100%;
+            height: 500px;
+            text-align: center;
+            background-color: white;
+        }
+
+        td {
+            border: 1px solid black;
+        }
+
+        /* BACK TO PORTFOLIO BUTTON */
+        .portfolio-back {
+            margin: 20px auto;
+            background-color: #ffe3f1;
+            border: 1.5px solid #eb6dbd;
+            border-radius: 10px;
+            padding: 12px;
+            width: 250px;
+        }
+
+        .portfolio-back a {
+            display: block;
+            background-color: #e954a0;
+            color: white;
+            text-decoration: none;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .portfolio-back a:hover {
+            background-color: #be185d;
+            transform: translateY(-3px);
+        }

@@ -1,0 +1,125 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9 url('images/pic.jpg') repeat;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 8px 25px rgba(150, 70, 150, 0.18);
+}
+
+h1 {
+    color: #be185d;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #8b5cf6;
+    margin-bottom: 25px;
+}
+
+/* LOAD USERS BUTTON */
+button {
+    padding: 12px 25px;
+    background: #ec4899;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #be185d;
+    transform: translateY(-3px);
+}
+
+/* USER CARDS */
+#userList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.user-card {
+    background: linear-gradient(135deg, #fce7f3, #f3e8ff);
+    padding: 20px;
+    border: 2px solid #e9a8d4;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(190, 24, 93, 0.15);
+}
+
+.user-card h3 {
+    color: #be185d;
+    margin-top: 0;
+}
+
+.user-card p {
+    color: #6b21a8;
+    font-size: 14px;
+}
+
+/* BACK TO PORTFOLIO */
+.portfolio-back {
+    margin-top: 25px;
+    background-color: #ffe3f1;
+    border: 1.5px solid #eb6dbd;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.portfolio-back a {
+    display: block;
+    background-color: #e954a0;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.portfolio-back a:hover {
+    background-color: #be185d;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}

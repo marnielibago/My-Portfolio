@@ -1,0 +1,669 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eb74d1;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    background: #651c60;
+    padding: 25px 5%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #aaa;
+}
+
+
+/* =========================
+   MAIN CONTACT CONTAINER
+========================= */
+
+.contact-container {
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+
+/* =========================
+   CONTACT BOXES
+========================= */
+
+.contact-box {
+    background: #c527c7;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 25px 50px 50px;
+    min-height: 650px;
+}
+
+
+/* =========================
+   LEFT SIDE MESSAGE FORM
+========================= */
+
+.contact-box h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 60px;
+    margin-top: 0;
+}
+
+#contactForm {
+    width: 100%;
+}
+
+#contactForm input,
+#contactForm textarea {
+    display: block;
+    width: 100%;
+    background: #5e253c;
+    border: 1px solid #444;
+    border-radius: 2px;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    padding: 20px;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#contactForm input {
+    height: 65px;
+}
+
+#contactForm textarea {
+    height: 180px;
+    resize: vertical;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: white;
+}
+
+#contactForm input::placeholder,
+#contactForm textarea::placeholder {
+    color: #888;
+}
+
+
+/* =========================
+   SEND MESSAGE BUTTON
+========================= */
+
+#contactForm button {
+    width: 304px;
+    max-width: 100%;
+    height: 63px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contactForm button:hover {
+    background: #ccc;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   BACK TO HOME BUTTON
+========================= */
+
+.back-home-section,
+.back-home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.back-home-section {
+    grid-column: 1 / -1;
+}
+
+.back-home-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e9a9cc, #d77eae);
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    border: 2px solid #f5c8df;
+    box-shadow: 0 5px 15px rgba(150, 90, 130, 0.2);
+    transition: all 0.3s ease;
+}
+
+.back-home-btn:hover {
+    background: linear-gradient(135deg, #bd6599, #b85c91);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(150, 90, 130, 0.3);
+}
+
+
+/* =========================
+   RIGHT SIDE LEAFLET MAP
+========================= */
+
+.location-section {
+    padding: 22px 30px 35px;
+    min-width: 0;
+    width: 100%;
+}
+
+.location-section h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.map-description {
+    color: white;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.leaflet-contact-map {
+    width: 100%;
+}
+
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-container {
+    position: relative;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+#locationSearch {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    background: #5e253c;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#locationSearch::placeholder {
+    color: #ddd;
+}
+
+#locationSearch:focus {
+    border-color: white;
+}
+
+#clearSearch {
+    padding: 12px 18px;
+    background: #651c60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#clearSearch:hover {
+    background: #7d3070;
+}
+
+
+/* =========================
+   SEARCH RESULTS
+========================= */
+
+#searchResults {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 65px;
+    background: white;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 5px;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.search-result-item {
+    padding: 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.search-result-item:hover {
+    background: #ffeaf5;
+    color: #cb2092;
+}
+
+.no-results {
+    padding: 12px;
+    color: #777;
+}
+
+
+/* =========================
+   LOCATION DROPDOWN
+========================= */
+
+.dropdown-container {
+    margin-bottom: 20px;
+}
+
+.dropdown-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+#locationDropdown {
+    width: 100%;
+    padding: 12px;
+    background: #5e253c;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   LEAFLET MAP DISPLAY
+   DIRECT MAP VERSION
+========================= */
+
+#mymap {
+    width: 100%;
+    height: 530px;
+    min-height: 350px;
+    display: block;
+    background: #e5e5e5;
+    border: 2px solid #d948a1;
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+
+/* =========================
+   LEAFLET MAP IFRAME
+   HOME MAP INSIDE CONTACT
+========================= */
+
+.contact-map-container {
+    width: 100%;
+    height: 650px;
+    border: 4px solid #d948a1;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contact-map-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* =========================
+   CUSTOM MAP MARKERS
+========================= */
+.my-marker {
+    width: 25px;
+    height: 25px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.bank-marker {
+    background: #0d9488;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.gov-marker {
+    background: #4f46e5;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.landmark-marker {
+    background: #9333ea;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.store-marker {
+    background: #ec4899;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+.nbsc-marker {
+    background: #5c16a3;
+     width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+.jollibee-marker {
+    background: #dc2626;
+      width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+.church-marker {
+    background: #2563eb;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+
+}
+
+.gas-marker {
+    background: #f59e0b;
+    width: 22px;
+    height: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================
+   MAP POPUP
+========================= */
+
+.leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.popup-title {
+    font-weight: bold;
+    font-size: 16px;
+    color: #ca18af;
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   MAP BUTTONS
+========================= */
+
+.map-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.map-controls button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #651c60;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.map-controls button:hover {
+    background: #7d3070;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #7d3070;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1100px) {
+
+    .contact-container {
+        gap: 25px;
+    }
+
+    .contact-box {
+        padding: 30px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    #mymap {
+        height: 450px;
+    }
+
+    .contact-map-container {
+        height: 550px;
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-box {
+        min-height: auto;
+    }
+
+    .location-section {
+        padding: 20px 0;
+    }
+
+    .contact-map-container {
+        height: 550px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .contact-container {
+        width: 92%;
+    }
+
+    .contact-box {
+        padding: 25px 20px;
+    }
+
+    .contact-box h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .location-section {
+        padding: 20px 0;
+    }
+
+    .location-section h2 {
+        font-size: 24px;
+    }
+
+    #mymap {
+        height: 350px;
+    }
+
+    .contact-map-container {
+        height: 450px;
+    }
+
+    .search-container {
+        flex-wrap: wrap;
+    }
+
+    #locationSearch {
+        flex-basis: 100%;
+    }
+
+    #clearSearch {
+        width: 100%;
+    }
+
+    #searchResults {
+        right: 0;
+    }
+
+    .map-controls {
+        flex-direction: column;
+    }
+
+    .map-controls button {
+        width: 100%;
+    }
+
+    #contactForm button {
+        width: 100%;
+    }
+}

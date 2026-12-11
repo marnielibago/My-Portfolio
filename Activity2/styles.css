@@ -1,0 +1,110 @@
+
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            background: #f4f4f9 url('images/pic.jpg') repeat;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Main Centered Card */
+        .container {
+            background-color: #fff5fa;
+            border: 2px solid #f472b6;
+            border-radius: 14px;
+            padding: 30px;
+            max-width: 720px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            margin-top: 0;
+            margin-bottom: 22px;
+            color: #be185d;
+            font-size: 28px;
+        }
+
+        /* Side-by-Side Colored Boxes */
+        .list-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .list-box {
+            flex: 1;
+            min-width: 260px;
+            border-radius: 12px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .colors-box {
+            background-color: #ffe3f1;
+            border: 2px solid #eb6dbd;
+        }
+
+        .bucket-box {
+            background-color: #e0f2fe;
+            border: 2px solid #38bdf8;
+        }
+
+        h3 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            color: #181515;
+            font-size: 24px;
+        }
+
+        /* Lists */
+        ol, ul {
+            display: inline-block;
+            text-align: left;
+            color: rgb(103, 7, 60);
+            font-size: 21px;
+            line-height: 1.5;
+            margin: 0;
+            padding-left: 25px;
+        }
+
+        ul ul {
+            display: block;
+            font-size: 19px;
+            margin-top: 4px;
+            margin-bottom: 4px;
+        }
+
+        /* BACK TO PORTFOLIO BUTTON */
+        .portfolio-back {
+            margin-top: 25px;
+            background-color: #ffe3f1;
+            border: 1.5px solid #eb6dbd;
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .portfolio-back a {
+            display: block;
+            background-color: #e954a0;
+            color: white;
+            text-decoration: none;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .portfolio-back a:hover {
+            background-color: #be185d;
+            transform: translateY(-3px);
+        }
+
+  

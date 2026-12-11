@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me - My Portfolio</title>
+
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- YOUR CUSTOM CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="navbar">
+            <h2 class="logo">CONTACT ME</h2>
+
+            <nav>
+                <a href="../index.html">HOME</a>
+                <a href="../ABOUT/index.html">ABOUT</a>
+                <a href="../ACTIVITIES/index.html">ACTIVITIES</a>
+                <a href="index.html" class="active">CONTACT ME</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTACT SECTION -->
+    <main class="contact-container">
+
+        <!-- LEFT SIDE: MESSAGE FORM -->
+        <section class="contact-box">
+
+            <h1>Send me a message!</h1>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- RIGHT SIDE: LEAFLET MAP -->
+        <section class="location-section">
+
+            <h2>Find Me Here</h2>
+
+            <div class="leaflet-contact-map">
+
+                <!-- SEARCH LOCATION -->
+                <div class="search-container">
+
+                    <input
+                        type="text"
+                        id="locationSearch"
+                        placeholder="Search pinned locations..."
+                        autocomplete="off"
+                    >
+
+                    <button id="clearSearch" type="button">
+                        Clear
+                    </button>
+
+                    <div
+                        id="searchResults"
+                        class="search-results">
+                    </div>
+
+                </div>
+
+
+                <!-- LOCATION DROPDOWN -->
+                <div class="dropdown-container">
+
+                    <label for="locationDropdown">
+                        Select a pinned location:
+                    </label>
+
+                    <select id="locationDropdown">
+
+                        <option value="">
+                            -- Choose Location --
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- LEAFLET MAP -->
+                <div id="mymap"></div>
+
+
+                <!-- MAP CONTROLS -->
+                <div class="map-controls">
+
+                    <button id="zoomOutBtn" type="button">
+                        Zoom Out
+                    </button>
+
+                    <button id="showAllBtn" type="button">
+                        Show All Locations
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BACK TO HOME -->
+        <section class="back-home-section">
+
+            <div class="back-home-card">
+
+                <a href="../index.html" class="back-home-btn">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>By Marnie O. Libago</p>
+        <p>My Personal Portfolio | 2026</p>
+
+    </footer>
+
+
+    <!-- LEAFLET JAVASCRIPT: LOAD FIRST -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- CONTACT FORM AND MAP JAVASCRIPT: LOAD SECOND -->
+<script src="script.js"></script>
+</body>
+</html>

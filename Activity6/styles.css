@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fce7f3, #e9d5ff, #dbeafe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 8px 25px rgba(150, 70, 150, 0.18);
+}
+
+h1 {
+    color: #be185d;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #8b5cf6;
+    margin-bottom: 28px;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prompt-btn {
+    background: #ec4899;
+}
+
+.prompt-btn:hover {
+    background: #be185d;
+    transform: translateY(-3px);
+}
+
+.mine-btn {
+    background: #8b5cf6;
+}
+
+.mine-btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+/* GREETING BOX */
+.output-box {
+    background: #fce7f3;
+    border: 2px solid #f9a8d4;
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 18px;
+    min-height: 90px;
+}
+
+.output-box h3 {
+    color: #be185d;
+    margin-bottom: 12px;
+}
+
+.output-box p {
+    color: #831843;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* SECOND MESSAGE BOX */
+.second-box {
+    background: #f3e8ff;
+    border: 2px solid #c084fc;
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 20px;
+    min-height: 90px;
+}
+
+.second-box h3 {
+    color: #7e22ce;
+    margin-bottom: 12px;
+}
+
+.second-box p {
+    color: #6b21a8;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* BACK TO PORTFOLIO */
+.portfolio-back {
+    margin-top: 20px;
+    background-color: #ffe3f1;
+    border: 1.5px solid #eb6dbd;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.portfolio-back a {
+    display: block;
+    background-color: #e954a0;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.portfolio-back a:hover {
+    background-color: #be185d;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+    .card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9 url('images/pic.jpg') repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.number-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 10px 30px rgba(150, 70, 150, 0.18);
+}
+
+h1 {
+    color: #be185d;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #8b5cf6;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* NUMBER DISPLAY */
+.number-box {
+    background: linear-gradient(135deg, #fbcfe8, #e9d5ff);
+    border: 3px solid #c084fc;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: inset 0 2px 10px rgba(150, 70, 150, 0.12);
+}
+
+#num1Show {
+    display: block;
+    color: #9d174d;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+button {
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.generate-btn {
+    background: #ec4899;
+}
+
+.generate-btn:hover {
+    background: #be185d;
+    transform: translateY(-3px);
+}
+
+.clear-btn {
+    background: #8b5cf6;
+}
+
+.clear-btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+.description {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* BACK TO PORTFOLIO */
+.portfolio-back {
+    margin-top: 20px;
+    background-color: #ffe3f1;
+    border: 1.5px solid #eb6dbd;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.portfolio-back a {
+    display: block;
+    background-color: #e954a0;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.portfolio-back a:hover {
+    background-color: #be185d;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+    .number-card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    #num1Show {
+        font-size: 50px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
