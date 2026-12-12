@@ -85,13 +85,12 @@ const activities = [
         link: "../Activity12/index.html"
     },
     {
-        title: "Activity 13 - Mode Match",
+        title: "Activity 13",
         image: "images/pic13.jpg",
-        description: "A fashion styling and shopping web application",
-        category: "Web Development",
-        link: "../ActivityProject/index.html"
+        description: "View my thirteenth school activity.",
+        category: "School Activity",
+        link: "../Activity13/index.html"
     },
-
 
 ];
 
