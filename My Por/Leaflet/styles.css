@@ -19,7 +19,7 @@ body {
 ======================================== */
 
 .header {
-    background-color: #0f766e;
+    background-color: #bf38cb;
     color: white;
     text-align: center;
     padding: 25px 15px;
@@ -47,7 +47,7 @@ body {
 .map-section h2 {
     text-align: center;
     margin-bottom: 20px;
-    color: #0f766e;
+    color: #ae2e93;
 }
 
 /* ========================================
@@ -73,21 +73,21 @@ body {
 }
 
 #locationSearch:focus {
-    border-color: #0f766e;
+    border-color: #b53fec;
     box-shadow: 0 0 5px rgba(15, 118, 110, 0.3);
 }
 
 #clearSearch {
     padding: 12px 18px;
     border: none;
-    background-color: #64748b;
+    background-color: #b53fec;
     color: white;
     border-radius: 8px;
     cursor: pointer;
 }
 
 #clearSearch:hover {
-    background-color: #475569;
+    background-color: #b53fec;
 }
 
 /* ========================================
@@ -118,7 +118,7 @@ body {
 
 .search-result-item:hover {
     background-color: #f0fdfa;
-    color: #0f766e;
+    color: #9f2fbe;
 }
 
 .search-result-item:last-child {
@@ -243,7 +243,7 @@ body {
 .popup-title {
     font-weight: bold;
     font-size: 16px;
-    color: #0f766e;
+    color: #b3419c;
     margin-bottom: 5px;
 }
 
@@ -263,14 +263,14 @@ body {
     padding: 12px 20px;
     border: none;
     border-radius: 8px;
-    background-color: #0f766e;
+    background-color:#7f1186;
     color: white;
     font-size: 14px;
     cursor: pointer;
 }
 
 .map-controls button:hover {
-    background-color: #115e59;
+    background-color: #7f1186;
 }
 
 /* ========================================
@@ -279,7 +279,7 @@ body {
 
 .footer {
     text-align: center;
-    background-color: #134e4a;
+    background-color: #9b1a6a;
     color: white;
     padding: 18px;
     margin-top: 30px;

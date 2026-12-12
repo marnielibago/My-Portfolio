@@ -77,14 +77,21 @@ const activities = [
         category: "Web Development",
         link: "../Activity11/index.html"
     },
+    {
+        title: "Activity 12",
+        image: "images/pic12.jpg",
+        description: "View my twelfth school activity.",
+        category: "School Activity",
+        link: "../Activity12/index.html"
+    },
+    {
+        title: "Activity 13 - Mode Match",
+        image: "images/pic13.jpg",
+        description: "A fashion styling and shopping web application",
+        category: "Web Development",
+        link: "../ActivityProject/index.html"
+    },
 
-{
-    title: "Activity 12 - Mode Match",
-    image: "images/pic12.jpg",
-    description: "A fashion styling and shopping web application",
-    category: "Web Development",
-    link: "../ActivityProject/index.html"
-},
 
 ];
 
@@ -120,7 +127,7 @@ activities.forEach((activity) => {
     const category = document.createElement("span");
     category.textContent = activity.category;
 
-  
+
     const button = document.createElement("a");
     button.className = "view-btn";
     button.href = activity.link;
