@@ -91,6 +91,13 @@ const activities = [
         category: "School Activity",
         link: "../Activity13/index.html"
     },
+     {
+        title: "ActivityProject",
+        image: "images/pic14.jpg",
+        description: "View my project activity.",
+        category: "Web Development",
+        link: "../ActivityProject/index.html"
+    },
 
 ];
 

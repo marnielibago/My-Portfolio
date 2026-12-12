@@ -63,8 +63,13 @@ const activities = [
     },
       {
         title: "Activity 13",
-        image: "images/pic13.jpg",
-        link: "../ActivityProject/index.html"
+        image: "../images/pic13.jpg",
+        link: "../../Activity13/index.html"
+    },
+    {
+        title: "ActivityProject",
+        image: "../images/pic14.jpg",
+        link: "../../ActivityProject/index.html"
     }
 ];
 
