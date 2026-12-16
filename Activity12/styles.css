@@ -1,5 +1,6 @@
+
 /* ========================================
-   GENERAL STYLING
+   1. GENERAL STYLING
 ======================================== */
 
 * {
@@ -14,8 +15,9 @@ body {
     color: #333;
 }
 
+
 /* ========================================
-   HEADER
+   2. HEADER
 ======================================== */
 
 .header {
@@ -34,8 +36,9 @@ body {
     font-size: 15px;
 }
 
+
 /* ========================================
-   MAIN CONTAINER
+   3. MAIN CONTAINER
 ======================================== */
 
 .container {
@@ -50,8 +53,9 @@ body {
     color: #ae2e93;
 }
 
+
 /* ========================================
-   SEARCH BAR
+   4. SEARCH BAR
 ======================================== */
 
 .search-container {
@@ -74,7 +78,7 @@ body {
 
 #locationSearch:focus {
     border-color: #b53fec;
-    box-shadow: 0 0 5px rgba(15, 118, 110, 0.3);
+    box-shadow: 0 0 5px rgba(181, 63, 236, 0.3);
 }
 
 #clearSearch {
@@ -87,11 +91,12 @@ body {
 }
 
 #clearSearch:hover {
-    background-color: #b53fec;
+    background-color: #921fae;
 }
 
+
 /* ========================================
-   SEARCH RESULTS
+   5. SEARCH RESULTS
 ======================================== */
 
 .search-results {
@@ -117,7 +122,7 @@ body {
 }
 
 .search-result-item:hover {
-    background-color: #f0fdfa;
+    background-color: #fce7f8;
     color: #9f2fbe;
 }
 
@@ -130,8 +135,9 @@ body {
     color: #777;
 }
 
+
 /* ========================================
-   LOCATION DROPDOWN
+   6. LOCATION DROPDOWN
 ======================================== */
 
 .dropdown-container {
@@ -154,85 +160,69 @@ body {
     background-color: white;
 }
 
+
 /* ========================================
-   MAP
+   7. MAP
 ======================================== */
 
 #mymap {
     width: 100%;
     height: 600px;
-    border: 2px solid #0f766e;
+    border: 3px solid #7f1186;
     border-radius: 10px;
     z-index: 1;
 }
 
+
 /* ========================================
-   CUSTOM MAP MARKERS
+   8. CUSTOM MAP MARKERS
 ======================================== */
+
+.nbsc-marker,
+.jollibee-marker,
+.church-marker,
+.bank-marker,
+.gov-marker,
+.landmark-marker,
+.store-marker {
+    width: 25px;
+    height: 25px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
 .nbsc-marker {
     background-color: #76a316;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
+
 .jollibee-marker {
     background-color: #dc2626;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
+
+.church-marker {
+    background-color: #d14b81;
+}
+
 .bank-marker {
     background-color: #0d9488;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
 .gov-marker {
     background-color: #0e773c;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
 .landmark-marker {
     background-color: #5d0ea7;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
 .store-marker {
     background-color: #ec4899;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
-/* Government marker */
-.church-marker {
-    background-color: #d14b81;
-    border: 3px solid white;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
-}
 
 /* ========================================
-   POPUP
+   9. POPUP
 ======================================== */
 
 .leaflet-popup-content {
@@ -247,8 +237,9 @@ body {
     margin-bottom: 5px;
 }
 
+
 /* ========================================
-   MAP BUTTONS
+   10. MAP BUTTONS
 ======================================== */
 
 .map-controls {
@@ -263,18 +254,19 @@ body {
     padding: 12px 20px;
     border: none;
     border-radius: 8px;
-    background-color:#7f1186;
+    background-color: #7f1186;
     color: white;
     font-size: 14px;
     cursor: pointer;
 }
 
 .map-controls button:hover {
-    background-color: #7f1186;
+    background-color: #570d5c;
 }
 
+
 /* ========================================
-   FOOTER
+   11. FOOTER
 ======================================== */
 
 .footer {
@@ -286,8 +278,9 @@ body {
     font-size: 13px;
 }
 
+
 /* ========================================
-   RESPONSIVE DESIGN
+   12. RESPONSIVE DESIGN
 ======================================== */
 
 @media screen and (max-width: 768px) {
@@ -333,4 +326,4 @@ body {
         width: 100%;
     }
 
-} 
+}

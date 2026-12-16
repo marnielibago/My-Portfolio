@@ -68,22 +68,22 @@ document.addEventListener("DOMContentLoaded", function () {
     }).setView([8.367, 124.866], 14);
 
 
-    /* ========================================
-       3. MAP TILE LAYER
-    ======================================== */
+ /* ========================================
+   3. MAP TILE LAYER - ESRI
+======================================== */
 
-    const tileLayer = L.tileLayer(
-        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-        {
-            maxZoom: 19,
-            attribution:
-                '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }
-    ).addTo(map);
+const tileLayer = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+    {
+        maxZoom: 19,
+        attribution:
+            "Tiles &copy; Esri"
+    }
+).addTo(map);
 
-    tileLayer.on("tileerror", function () {
-        console.error("Map tiles could not load. Check your internet connection.");
-    });
+tileLayer.on("tileerror", function (error) {
+    console.error("Map tiles failed to load:", error);
+});
 
 
     /* ========================================
@@ -121,6 +121,7 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "church"
         },
+
         {
             id: "4",
             name: "LANDBANK Manolo Fortich",
@@ -130,6 +131,7 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "bank"
         },
+
         {
             id: "5",
             name: "Manolo Fortich Municipal Police Station",
@@ -139,6 +141,7 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "government"
         },
+
         {
             id: "6",
             name: "Manolo Fortich Municipal Gymnasium",
@@ -148,7 +151,8 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "landmark"
         },
-       {
+
+        {
             id: "7",
             name: "Manolo Fortich Fire Station (BFP)",
             description: "Bureau of Fire Protection station in Manolo Fortich, Bukidnon.",
@@ -157,6 +161,7 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "government"
         },
+
         {
             id: "8",
             name: "Manolo Fortich Central Elementary School",
@@ -166,6 +171,7 @@ document.addEventListener("DOMContentLoaded", function () {
             zoom: 18,
             type: "school"
         },
+
         {
             id: "9",
             name: "7-Eleven Manolo Centro",
@@ -177,15 +183,14 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         {
-            id: "11",
+            id: "10",
             name: "RM C Petrol",
-            description: "Gas station along Sayre Highway, Manolo Fortich, Bukidnon.",
+            description: "Gas station along Sayre Highway, Manolo Fortich, Bukidnon. Our house is located nearby.",
             lat: 8.3710,
             lng: 124.8645,
             zoom: 18,
             type: "gas"
         }
-
 
     ];
 
@@ -223,18 +228,21 @@ document.addEventListener("DOMContentLoaded", function () {
             iconSize: [22, 22],
             iconAnchor: [11, 11]
         }),
+
         government: L.divIcon({
             className: "",
             html: '<div class="gov-marker"></div>',
             iconSize: [22, 22],
             iconAnchor: [11, 11]
         }),
+
         landmark: L.divIcon({
             className: "",
             html: '<div class="landmark-marker"></div>',
             iconSize: [22, 22],
             iconAnchor: [11, 11]
         }),
+
         store: L.divIcon({
             className: "",
             html: '<div class="store-marker"></div>',

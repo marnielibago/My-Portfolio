@@ -34,79 +34,95 @@ const locations = [
     },
 
     {
-        id: "2",
-        name: "Jollibee Manolo Fortich",
-        description: "Jollibee branch in Manolo Fortich, Bukidnon.",
-        lat: 8.3674375,
-        lng: 124.8654375,
-        zoom: 18,
-        type: "restaurant"
-    },
+            id: "2",
+            name: "Jollibee Manolo Fortich",
+            description: "Jollibee branch in Manolo Fortich, Bukidnon.",
+            lat: 8.3674375,
+            lng: 124.8654375,
+            zoom: 18,
+            type: "restaurant"
+        },
 
-    {
-        id: "3",
-        name: "LANDBANK Manolo Fortich",
-        description: "LANDBANK branch at Heritage Compound, Tankulan, Manolo Fortich, Bukidnon.",
-        lat: 8.3717,
-        lng: 124.8564,
-        zoom: 18,
-        type: "bank"
-    },
-    {
-        id: "4",
-        name: "Manolo Fortich Municipal Police Station",
-        description: "Municipal police station along Sayre Highway, Manolo Fortich, Bukidnon.",
-        lat: 8.36954,
-        lng: 124.86806,
-        zoom: 18,
-        type: "government"
-    },
-    {
-        id: "5",
-        name: "Manolo Fortich Municipal Gymnasium",
-        description: "Public municipal gymnasium in Manolo Fortich, Bukidnon.",
-        lat: 8.36842,
-        lng: 124.86674,
-        zoom: 18,
-        type: "landmark"
-    },
-    {
-        id: "7",
-        name: "Manolo Fortich Fire Station (BFP)",
-        description: "Bureau of Fire Protection station in Manolo Fortich, Bukidnon.",
-        lat: 8.3688,
-        lng: 124.8675,
-        zoom: 18,
-        type: "government"
-    },
-    {
-        id: "7",
-        name: "Manolo Fortich Central Elementary School",
-        description: "Public elementary school in Barangay Tankulan, Manolo Fortich, Bukidnon.",
-        lat: 8.368174,
-        lng: 124.864371,
-        zoom: 18,
-        type: "school"
-    },
-    {
-        id: "8",
-        name: "7-Eleven Manolo Centro",
-        description: "Convenience store along Sayre Highway, Tankulan, Manolo Fortich, Bukidnon.",
-        lat: 8.36879,
-        lng: 124.86477,
-        zoom: 18,
-        type: "store"
-    },
+        {
+            id: "3",
+            name: "Our Lady of Immaculate Conception Parish Church",
+            description: "Roman Catholic church in Manolo Fortich, Bukidnon.",
+            lat: 8.368593888447721,
+            lng: 124.86579096119075,
+            zoom: 18,
+            type: "church"
+        },
 
-    {
-        id: "9",
-        name: "Our Lady of Immaculate Conception Parish Church",
-        description: "Roman Catholic church..",
-        lat: 8.368593888447721,
-        lng: 124.86579096119075,
-        zoom: 18,
-        type: "church"
-    },
+        {
+            id: "4",
+            name: "LANDBANK Manolo Fortich",
+            description: "LANDBANK branch at Heritage Compound, Tankulan, Manolo Fortich, Bukidnon.",
+            lat: 8.3717,
+            lng: 124.8564,
+            zoom: 18,
+            type: "bank"
+        },
+
+        {
+            id: "5",
+            name: "Manolo Fortich Municipal Police Station",
+            description: "Municipal police station along Sayre Highway, Manolo Fortich, Bukidnon.",
+            lat: 8.36954,
+            lng: 124.86806,
+            zoom: 18,
+            type: "government"
+        },
+
+        {
+            id: "6",
+            name: "Manolo Fortich Municipal Gymnasium",
+            description: "Public municipal gymnasium in Manolo Fortich, Bukidnon.",
+            lat: 8.36842,
+            lng: 124.86674,
+            zoom: 18,
+            type: "landmark"
+        },
+
+        {
+            id: "7",
+            name: "Manolo Fortich Fire Station (BFP)",
+            description: "Bureau of Fire Protection station in Manolo Fortich, Bukidnon.",
+            lat: 8.3688,
+            lng: 124.8675,
+            zoom: 18,
+            type: "government"
+        },
+
+        {
+            id: "8",
+            name: "Manolo Fortich Central Elementary School",
+            description: "Public elementary school in Barangay Tankulan, Manolo Fortich, Bukidnon.",
+            lat: 8.368174,
+            lng: 124.864371,
+            zoom: 18,
+            type: "school"
+        },
+
+        {
+            id: "9",
+            name: "7-Eleven Manolo Centro",
+            description: "Convenience store along Sayre Highway, Tankulan, Manolo Fortich, Bukidnon.",
+            lat: 8.36879,
+            lng: 124.86477,
+            zoom: 18,
+            type: "store"
+        },
+
+        {
+            id: "10",
+            name: "RM C Petrol",
+            description: "Gas station along Sayre Highway, Manolo Fortich, Bukidnon. Our house is located nearby.",
+            lat: 8.3710,
+            lng: 124.8645,
+            zoom: 18,
+            type: "gas"
+        }
+
 
 ];
 

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,34 +8,39 @@
 
     <title>Leaflet Interactive Location Map</title>
 
-    <!-- Leaflet CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-    <!-- Leaflet JavaScript -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-    <!-- Custom JavaScript -->
-   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script defer src="script.js"></script>
-    <!-- Custom CSS -->
+    <!-- CUSTOM CSS -->
     <link rel="stylesheet" href="styles.css">
+
+    <!-- LEAFLET JAVASCRIPT - LOAD ONCE ONLY -->
+    <script defer
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script defer src="script.js"></script>
+
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- HEADER -->
     <header class="header">
         <h1>Location Map</h1>
         <p>Interactive Map using LeafletJS</p>
     </header>
 
-    <!-- Main Container -->
+    <!-- MAIN CONTAINER -->
     <main class="container">
 
         <section class="map-section">
 
             <h2>Find a Location</h2>
 
-            <!-- Search Bar -->
+            <!-- SEARCH BAR -->
             <div class="search-container">
 
                 <input
@@ -48,15 +54,13 @@
                     Clear
                 </button>
 
-                <!-- Search Results -->
-                <div
-                    id="searchResults"
-                    class="search-results"
-                ></div>
+                <div id="searchResults"
+                    class="search-results">
+                </div>
 
             </div>
 
-            <!-- Location Dropdown -->
+            <!-- LOCATION DROPDOWN -->
             <div class="dropdown-container">
 
                 <label for="locationDropdown">
@@ -69,23 +73,17 @@
 
             </div>
 
-            <!-- Map -->
+            <!-- MAP -->
             <div id="mymap"></div>
 
-            <!-- Map Controls -->
+            <!-- MAP CONTROLS -->
             <div class="map-controls">
 
-                <button
-                    id="zoomOutBtn"
-                    type="button"
-                >
+                <button id="zoomOutBtn" type="button">
                     Zoom Out
                 </button>
 
-                <button
-                    id="showAllBtn"
-                    type="button"
-                >
+                <button id="showAllBtn" type="button">
                     Show All Locations
                 </button>
 
@@ -95,11 +93,12 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer class="footer">
         <p>
-            Powered by LeafletJS and OpenStreetMap
+            Powered by LeafletJS and Esri World Street Map
         </p>
     </footer>
+
 </body>
-</html> fix
+</html>
