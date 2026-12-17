@@ -1,0 +1,549 @@
+
+/* ========================================
+   1. GENERAL SETTINGS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eb74d1;
+    color: white;
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   2. NAVIGATION BAR
+======================================== */
+
+header {
+    background-color: #651c60;
+    padding: 25px 5%;
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffb8ed;
+}
+
+
+/* ========================================
+   3. CONTACT MAIN CONTAINER
+======================================== */
+
+.contact-container {
+    width: 95%;
+    max-width: 1500px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 25px;
+    align-items: start;
+}
+
+
+/* ========================================
+   4. CONTACT BOXES
+======================================== */
+
+.contact-box {
+    background-color: #f8d9f1;
+    color: #651c60;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    min-width: 0;
+}
+
+.contact-box h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.contact-box h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.map-description {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #651c60;
+}
+
+
+/* ========================================
+   5. CONTACT FORM
+======================================== */
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d9a1d0;
+    border-radius: 8px;
+    background-color: white;
+    color: #333;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #a32c91;
+    box-shadow: 0 0 5px rgba(163, 44, 145, 0.3);
+}
+
+#contactForm textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+#contactForm button {
+    padding: 15px;
+    background-color: #651c60;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contactForm button:hover {
+    background-color: #9b328f;
+}
+
+#formStatus {
+    margin-top: 15px;
+    text-align: center;
+    color: #651c60;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   6. LEAFLET SEARCH BAR
+======================================== */
+
+.location-section {
+    position: relative;
+    overflow: visible;
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#locationSearch {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-size: 15px;
+    outline: none;
+}
+
+#locationSearch:focus {
+    border-color: #b53fec;
+    box-shadow: 0 0 5px rgba(181, 63, 236, 0.3);
+}
+
+#clearSearch {
+    padding: 12px 20px;
+    border: none;
+    background-color: #b53fec;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#clearSearch:hover {
+    background-color: #9228c4;
+}
+
+
+/* ========================================
+   7. SEARCH RESULTS
+======================================== */
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 75px;
+    background-color: white;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 5px;
+    z-index: 1000;
+    max-height: 250px;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.search-result-item {
+    padding: 13px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.search-result-item:hover {
+    background-color: #fceafa;
+    color: #9f2fbe;
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.no-results {
+    padding: 13px 15px;
+    color: #777;
+}
+
+
+/* ========================================
+   8. LOCATION DROPDOWN
+======================================== */
+
+.dropdown-container {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.dropdown-container label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+    color: #333;
+}
+
+#locationDropdown {
+    width: 100%;
+    padding: 13px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    color: #333;
+    outline: none;
+    cursor: pointer;
+}
+
+#locationDropdown:focus {
+    border-color: #b53fec;
+}
+
+
+/* ========================================
+   9. LEAFLET MAP
+======================================== */
+
+#mymap {
+    width: 100%;
+    height: 550px;
+    min-height: 400px;
+    border: 3px solid #651c60;
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    background-color: #eeeeee;
+}
+
+.leaflet-container {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 9px;
+}
+
+
+/* ========================================
+   10. CUSTOM MAP MARKERS
+======================================== */
+
+.nbsc-marker,
+.jollibee-marker,
+.bank-marker,
+.gov-marker,
+.landmark-marker,
+.store-marker,
+.church-marker {
+    width: 25px;
+    height: 25px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.nbsc-marker {
+    background-color: #76a316;
+}
+
+.jollibee-marker {
+    background-color: #dc2626;
+}
+
+.bank-marker {
+    background-color: #0d9488;
+}
+
+.gov-marker {
+    background-color: #0e773c;
+}
+
+.landmark-marker {
+    background-color: #5d0ea7;
+}
+
+.store-marker {
+    background-color: #ec4899;
+}
+
+.church-marker {
+    background-color: #d14b81;
+}
+
+
+/* ========================================
+   11. MAP POPUP
+======================================== */
+
+.leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.popup-title {
+    font-weight: bold;
+    font-size: 16px;
+    color: #b3419c;
+    margin-bottom: 5px;
+}
+
+
+/* ========================================
+   12. MAP BUTTONS
+======================================== */
+
+.map-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.map-controls button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7f1186;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.map-controls button:hover {
+    background-color: #a52aad;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   13. BACK TO HOME BUTTON
+======================================== */
+
+.back-home-section {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.back-home-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #651c60;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-home-btn:hover {
+    background-color: #9b328f;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   14. FOOTER
+======================================== */
+
+footer {
+    width: 100%;
+    background-color: #651c60;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   15. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 1000px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+
+    #mymap {
+        height: 500px;
+    }
+
+}
+
+
+/* ========================================
+   16. MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .contact-container {
+        width: 94%;
+        margin: 20px auto;
+        gap: 18px;
+    }
+
+    .contact-box {
+        padding: 18px;
+    }
+
+    .contact-box h1 {
+        font-size: 23px;
+    }
+
+    .contact-box h2 {
+        font-size: 24px;
+    }
+
+    #mymap {
+        height: 400px;
+        min-height: 400px;
+    }
+
+    .search-container {
+        flex-wrap: wrap;
+    }
+
+    #locationSearch {
+        width: 100%;
+    }
+
+    .map-controls {
+        flex-direction: column;
+    }
+
+    .map-controls button {
+        width: 100%;
+    }
+
+    .back-home-btn {
+        width: 100%;
+    }
+
+}

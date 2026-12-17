@@ -1,0 +1,180 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me - My Portfolio</title>
+
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+
+
+
+
+    <!-- CONTACT AND MAP JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <!-- YOUR CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+
+    <!-- MAP HEIGHT: IMPORTANT -->
+    <style>
+        #mymap {
+            width: 100%;
+            height: 500px;
+            min-height: 500px;
+            display: block;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="navbar">
+
+            <h2 class="logo">CONTACT ME</h2>
+
+            <nav>
+                <a href="../index.html">HOME</a>
+                <a href="../ABOUT/index.html">ABOUT</a>
+                <a href="../ACTIVITIES/index.html">ACTIVITIES</a>
+                <a href="index.html" class="active">CONTACT ME</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTACT CONTAINER -->
+    <main class="contact-container">
+
+        <!-- LEFT SIDE: CONTACT FORM -->
+        <section class="contact-box">
+
+            <h1>Send me a message!</h1>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+            <p id="formStatus"></p>
+
+        </section>
+
+
+        <!-- RIGHT SIDE: LEAFLET MAP -->
+        <section class="contact-box location-section">
+
+            <h2>My Location</h2>
+
+            <p class="map-description">
+                Explore important locations around Manolo Fortich,
+                Bukidnon using the interactive map.
+            </p>
+
+
+            <!-- SEARCH BAR -->
+            <div class="search-container">
+
+                <input type="text" id="locationSearch" placeholder="Search pinned locations..." autocomplete="off">
+
+                <button id="clearSearch" type="button">
+                    Clear
+                </button>
+
+                <div id="searchResults" class="search-results">
+                </div>
+
+            </div>
+
+
+            <!-- LOCATION DROPDOWN -->
+            <div class="dropdown-container">
+
+                <label for="locationDropdown">
+                    Select a pinned location:
+                </label>
+
+                <select id="locationDropdown">
+
+                    <option value="">
+                        -- Choose Location --
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- ACTUAL LEAFLET MAP -->
+            <div id="mymap"></div>
+
+
+            <!-- MAP BUTTONS -->
+            <div class="map-controls">
+
+                <button id="zoomOutBtn" type="button">
+                    Zoom Out
+                </button>
+
+                <button id="showAllBtn" type="button">
+                    Show All Locations
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- BACK TO HOME -->
+        <div class="back-home-section">
+
+            <a href="../index.html" class="back-home-btn">
+                BACK TO HOME
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 My Personal Portfolio</p>
+        <p>By Marnie O. Libago</p>
+
+    </footer>
+
+
+
+
+</body>
+
+</html>
+```
